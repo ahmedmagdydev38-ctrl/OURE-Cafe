@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#211711">
+<title>OURE — The Art of Indulgence | باتيسري في الإسكندرية</title>
+<meta name="description" content="OURE باتيسري في الإسكندرية: كيك، معجنات فرنسية وحلويات صُنعت بعناية وتُقدَّم طازجة كل يوم.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="OURE — The Art of Indulgence">
+<meta property="og:description" content="تفاصيل صغيرة، مذاق لا يُنسى. حلويات صُنعت بعناية لتستمتع بها على مهل.">
+<meta property="og:image" content="./img/panner(2).avif">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23211711'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23c6a46a'%3EO%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+/* ============ TOKENS (نفس الألوان الأصلية) ============ */
+:root{
+  --ink:#211711;--ink2:#302219;--gold:#c6a46a;--cream:#f2eadc;--paper:#e8dece;--muted:#a99a86;
+  --line:rgba(198,164,106,.28);
+  --serif:"Playfair Display",Georgia,serif;
+  --sans:"DM Sans","Cairo",sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--sans);overflow-x:hidden;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+img{display:block;max-width:100%}
+:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+.skip{position:absolute;top:-60px;right:16px;z-index:100;background:var(--gold);color:var(--ink);padding:10px 18px;font-size:13px;font-weight:600;transition:top .2s}
+.skip:focus{top:12px}
+.topline{height:3px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+
+/* ============ HEADER ============ */
+header{position:fixed;z-index:50;top:0;left:0;width:100%;padding:31px 6.2% 25px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(242,234,220,.14);transition:padding .35s var(--ease),background .35s,border-color .35s,box-shadow .35s}
+header.scrolled{padding:15px 6.2%;background:rgba(33,23,17,.93);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-color:var(--line);box-shadow:0 12px 40px #0005}
+.logo{font:600 34px var(--serif);letter-spacing:.16em;color:var(--cream);direction:ltr;transition:font-size .35s var(--ease)}
+.logo span{color:var(--gold)}
+header.scrolled .logo{font-size:28px}
+.nav{display:flex;gap:34px;align-items:center;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#e4d8c7}
+.nav a{position:relative;padding:6px 0;transition:color .25s}
+.nav a:after{content:"";position:absolute;right:0;bottom:0;width:0;height:1px;background:var(--gold);transition:width .35s var(--ease)}
+.nav a:hover,.nav a.active{color:var(--gold)}
+.nav a:hover:after,.nav a.active:after{width:100%}
+.nav-cta{border:1px solid var(--gold);padding:12px 20px;color:var(--gold);font-size:11px;letter-spacing:.15em;transition:background .3s,color .3s}
+.nav-cta:hover{background:var(--gold);color:var(--ink)}
+.menu-toggle{display:none;background:none;border:0;color:var(--cream);font-size:26px;line-height:1;padding:6px}
+
+/* ============ HERO ============ */
+.hero{min-height:790px;height:100svh;max-height:1000px;position:relative;display:grid;grid-template-columns:48% 52%;align-items:center;padding:130px 8% 70px;overflow:hidden;background:radial-gradient(ellipse at 72% 46%,#4a3021 0,#2b1c15 38%,#211711 72%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#211711 0%,rgba(33,23,17,.94) 34%,rgba(33,23,17,.18) 100%);pointer-events:none}
+.hero-copy{position:relative;z-index:2;max-width:550px}
+.eyebrow{font-size:11px;letter-spacing:.32em;color:var(--gold);text-transform:uppercase;display:flex;align-items:center;gap:14px}
+.eyebrow:before{content:"";width:36px;height:1px;background:var(--gold)}
+h1{font:400 clamp(62px,8vw,116px)/.95 var(--serif);letter-spacing:-.055em;margin:28px 0 22px;direction:ltr;text-align:right}
+h1 em{color:var(--gold);font-weight:400}
+.hero-copy p{font-size:15px;line-height:2;color:#c7b9a7;max-width:390px;margin:0 0 34px}
+.primary-link{display:inline-flex;align-items:center;gap:22px;padding:15px 0;border-bottom:1px solid var(--gold);font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--cream);transition:color .25s,gap .35s var(--ease)}
+.primary-link b{font-size:20px;color:var(--gold);font-weight:400;transition:transform .3s}
+.primary-link:hover{color:var(--gold)}
+.primary-link:hover b{transform:translateX(-7px)}
+.hero-visual{position:absolute;z-index:1;left:6%;top:16%;width:53%;height:73%;border-radius:48% 48% 3px 3px;overflow:hidden;box-shadow:0 35px 100px #0008;transform:translateY(20px);animation:rise 1.2s .15s both}
+.hero-visual img{width:100%;height:100%;object-fit:cover;filter:brightness(.8) saturate(.8);transform:scale(1.04);animation:slowzoom 14s ease-in-out infinite alternate}
+.hero-visual:after{content:"";position:absolute;inset:0;border:1px solid #d4b77a66;border-radius:inherit;pointer-events:none}
+.hero-stamp{position:absolute;z-index:3;left:8%;bottom:11%;border:1px solid var(--gold);border-radius:50%;width:108px;height:108px;display:grid;place-items:center;text-align:center;color:var(--gold);font:12px/1.5 var(--serif);transform:rotate(-12deg);background:#21171199}
+.hero-index{position:absolute;bottom:35px;right:6.2%;font-size:10px;letter-spacing:.22em;color:#a8977f;direction:ltr}
+.hero-index span{color:var(--gold)}
+/* حركة الدخول: لحظة واحدة منسقة عند فتح الصفحة */
+.js .hero-copy>*{opacity:0;transform:translateY(22px);animation:fadeup .9s var(--ease) forwards}
+.js .hero-copy>:nth-child(2){animation-delay:.15s}
+.js .hero-copy>:nth-child(3){animation-delay:.3s}
+.js .hero-copy>:nth-child(4){animation-delay:.45s}
+
+/* ============ SECTIONS ============ */
+.section{padding:125px 8%;position:relative}
+.section-kicker{color:var(--gold);font-size:11px;letter-spacing:.25em;text-transform:uppercase;margin-bottom:22px}
+.section-title{font:400 clamp(42px,5vw,72px)/1.08 var(--serif);letter-spacing:-.04em;margin:0}
+.section-title em{color:var(--gold);font-weight:400}
+.section-intro{color:#b9aa98;line-height:2;font-size:14px;max-width:420px}
+
+/* ============ MENU ============ */
+.menu-section{background:var(--cream);color:var(--ink);padding-top:115px;padding-bottom:130px}
+.menu-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:46px;gap:30px}
+.menu-section .section-kicker{color:#8a6535}
+.menu-section .section-intro{color:#6b5d4d}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:38px;padding-bottom:26px;border-bottom:1px solid #cdbda4}
+.filter{background:transparent;border:1px solid #b9a88f;color:#5b4d3d;padding:10px 22px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;transition:all .3s var(--ease)}
+.filter:hover{border-color:#8a6535;color:var(--ink)}
+.filter[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--gold)}
+.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dish{position:relative;overflow:hidden;background:#e2d6c5;display:flex;flex-direction:column;animation:fadein .55s var(--ease) both}
+.dish[hidden]{display:none}
+.dish-image{height:330px;overflow:hidden;position:relative;background:#d6c8b4}
+.dish-image img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease);filter:saturate(.82)}
+.dish:hover .dish-image img{transform:scale(1.07)}
+.dish-tag{position:absolute;top:16px;right:16px;background:var(--ink);color:var(--gold);font-size:10px;letter-spacing:.16em;text-transform:uppercase;padding:6px 12px}
+.dish-info{padding:22px 24px 24px;display:flex;justify-content:space-between;gap:15px;align-items:start;flex:1}
+.dish-name{font:500 23px var(--serif);margin:0 0 8px;direction:ltr;text-align:right}
+.dish-desc{font-size:13px;color:#6f6252;line-height:1.8;margin:0}
+.price{font:20px var(--serif);color:#80602f;white-space:nowrap;direction:ltr}
+.order{display:none;align-items:center;justify-content:space-between;margin:0 24px 22px;padding-top:14px;border-top:1px solid #c9b99f;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#5b4d3d;transition:color .25s}
+.order b{font-weight:400;color:#80602f;font-size:18px;transition:transform .3s}
+.order:hover{color:var(--ink)}
+.order:hover b{transform:translateX(-6px)}
+.has-order .order{display:flex}
+.menu-note{margin-top:38px;text-align:center;color:#7a6b58;font-size:11px;letter-spacing:.16em}
+
+/* ============ STORY ============ */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:center;background:#2b1d15}
+.story-photo{height:590px;position:relative}
+.story-photo img{width:100%;height:100%;object-fit:cover;filter:brightness(.82) saturate(.75);position:relative;z-index:1}
+.story-photo:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:0;pointer-events:none}
+.story-copy{padding:30px 0}
+.story-copy .section-intro{margin:28px 0 34px}
+.facts{display:flex;gap:38px;margin:0 0 36px;padding:22px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);max-width:420px}
+.facts div{display:grid;gap:4px}
+.facts dt{font:400 30px var(--serif);color:var(--gold);direction:ltr;text-align:right}
+.facts dd{margin:0;font-size:12px;color:#b9aa98}
+.facts{margin-inline:0}
+
+/* ============ PAIRINGS ============ */
+.pairings{background:#e9dfd0;color:var(--ink);padding:110px 8%}
+.pairings .section-kicker{color:#8a6535}
+.pairings-head{text-align:center;margin-bottom:55px}
+.pairings-head .section-intro{margin:20px auto 0;color:#6b5d4d}
+.pairing-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #b9a88f;border-bottom:1px solid #b9a88f}
+.pairing{padding:38px 28px;text-align:center;border-left:1px solid #b9a88f;transition:background .35s}
+.pairing:last-child{border-left:0}
+.pairing:hover{background:#efe6d8}
+.pairing svg{width:34px;height:34px;stroke:#8a6535;fill:none;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round;margin:0 auto}
+.pairing h3{font:400 28px var(--serif);margin:16px 0 10px;direction:ltr}
+.pairing p{font-size:13px;color:#6b5d4d;line-height:1.9;margin:0}
+
+/* ============ ATELIER ============ */
+.atelier{display:grid;grid-template-columns:1.1fr .9fr;min-height:590px;background:#211711}
+.atelier-visual{min-height:540px;overflow:hidden}
+.atelier-visual img{width:100%;height:100%;object-fit:cover;filter:brightness(.72) saturate(.7)}
+.atelier-copy{padding:100px 12%;display:flex;flex-direction:column;justify-content:center}
+.atelier-copy .section-intro{margin:25px 0 30px}
+
+/* ============ QUOTE ============ */
+.quote{padding:110px 8%;text-align:center;background:#302219}
+.quote-mark{font:70px var(--serif);color:var(--gold);line-height:.7}
+.quote blockquote{font:400 clamp(27px,4vw,46px)/1.35 var(--serif);max-width:850px;margin:25px auto;color:#e9dfd0}
+.quote small{font-size:11px;letter-spacing:.24em;color:var(--gold);text-transform:uppercase}
+
+/* ============ ORDER BAND (يظهر فقط لو أضفت رقم واتساب) ============ */
+.reserve{display:none;padding:80px 8%;background:var(--gold);color:var(--ink);align-items:center;justify-content:space-between;gap:30px}
+.has-order .reserve{display:flex}
+.reserve h2{font:400 clamp(30px,4vw,48px)/1.15 var(--serif);margin:0;letter-spacing:-.03em;direction:ltr}
+.reserve p{margin:10px 0 0;font-size:14px;color:#3b2c1e}
+.reserve a{flex:none;background:var(--ink);color:var(--cream);padding:18px 34px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;transition:background .3s,color .3s}
+.reserve a:hover{background:var(--cream);color:var(--ink)}
+
+/* ============ FOOTER ============ */
+footer{padding:70px 8% 30px;background:#18110d}
+.footer-main{display:flex;justify-content:space-between;align-items:start;padding-bottom:55px;border-bottom:1px solid #ffffff1c;gap:35px}
+.footer-brand p{font-size:12px;color:#a8977f;line-height:1.8;max-width:260px}
+.footer-links{display:flex;gap:65px}
+.footer-links div{display:grid;gap:15px;align-content:start}
+.footer-links strong{font-size:10px;letter-spacing:.2em;color:var(--gold);font-weight:500;margin-bottom:5px}
+.footer-links a{font-size:12px;color:#c7b9a7;transition:color .25s}
+.footer-links a:hover{color:var(--gold)}
+.footer-bottom{display:flex;justify-content:space-between;padding-top:22px;color:#8a7b6b;font-size:10px;letter-spacing:.1em;direction:ltr}
+.to-top{position:fixed;z-index:40;bottom:24px;left:24px;width:46px;height:46px;border:1px solid var(--gold);background:rgba(33,23,17,.88);color:var(--gold);font-size:18px;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .3s,transform .3s,background .3s,color .3s}
+.to-top.show{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--gold);color:var(--ink)}
+
+/* ============ MOTION ============ */
+.js .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+.js .reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes rise{to{transform:translateY(0)}}
+@keyframes slowzoom{to{transform:scale(1.13)}}
+@keyframes fadeup{to{opacity:1;transform:none}}
+@keyframes fadein{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+
+/* ============ RESPONSIVE ============ */
+@media(max-width:850px){
+  header{padding:20px 6%}header.scrolled{padding:14px 6%}.nav{gap:18px}
+  .hero{min-height:760px;grid-template-columns:1fr;padding:150px 8% 60px}
+  .hero:after{background:linear-gradient(0deg,#211711 0%,rgba(33,23,17,.8) 48%,rgba(33,23,17,.2) 100%)}
+  .hero-visual{width:76%;height:53%;left:8%;top:12%;opacity:.75}
+  .hero-copy{align-self:end;margin-bottom:65px}
+  .hero-stamp{bottom:8%;left:7%;width:85px;height:85px;font-size:10px}
+    .menu-grid{grid-template-columns:repeat(2,1fr)}
+  .dish-image{height:270px}
+  .story{gap:6%}.story-photo{height:470px}
+  .atelier-copy{padding:70px 9%}
+  .reserve{flex-direction:column;align-items:flex-start}
+}
+@media(max-width:620px){
+  header{padding:18px 6%}.logo{font-size:29px}header.scrolled .logo{font-size:25px}
+  .menu-toggle{display:block;z-index:12}
+  .nav{display:none;position:absolute;top:100%;right:0;left:0;background:#211711f8;padding:28px 8%;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}
+  .nav.open{display:flex}.nav-cta{display:none}
+  .hero{min-height:740px;height:96svh;padding:130px 7% 45px}
+  .hero-visual{width:90%;height:44%;left:5%;top:14%;border-radius:48% 48% 2px 2px;opacity:.9}
+  .hero-copy{margin-bottom:70px}.hero-copy p{font-size:14px;max-width:310px}
+  h1{font-size:62px;margin:20px 0 16px}
+  .section{padding:85px 7%}
+  .menu-head{display:block;margin-bottom:35px}.menu-head .section-intro{margin-top:18px}
+  .filters{flex-wrap:nowrap;overflow-x:auto;margin-inline:-7%;padding-inline:7%;scrollbar-width:none}.filters::-webkit-scrollbar{display:none}.filter{flex:none}
+  .menu-grid{grid-template-columns:1fr;gap:18px}
+  .dish-image{height:310px}.dish-info{padding:18px 20px}.order{margin:0 20px 20px}
+  .story{grid-template-columns:1fr;gap:45px}.story-photo{height:390px;margin-left:12px}.story-copy{padding:0}
+  .pairings{padding:85px 7%}.pairing-grid{grid-template-columns:1fr}
+  .pairing{border-left:0;border-bottom:1px solid #b9a88f;padding:28px 10px}.pairing:last-child{border-bottom:0}
+  .atelier{grid-template-columns:1fr}.atelier-visual{min-height:330px;height:330px}.atelier-copy{padding:65px 7%}
+  .quote{padding:85px 7%}.reserve{padding:60px 7%}
+  .footer-main{display:block}.footer-links{margin-top:40px;gap:45px}.footer-bottom{gap:15px;flex-wrap:wrap}
+  .hero-index{right:7%;bottom:20px}.to-top{bottom:16px;left:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}
+  .js .reveal,.js .hero-copy>*{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#menu">تخطَّ إلى القائمة</a>
+<div class="topline"></div>
+<header id="top">
+  <a class="logo" href="#home" aria-label="OURE — الرئيسية">OUR<span>E</span>.</a>
+  <button class="menu-toggle" aria-label="فتح القائمة" aria-expanded="false" aria-controls="nav">☰</button>
+  <nav class="nav" id="nav" aria-label="القائمة الرئيسية">
+    <a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#pairings">Pairings</a><a href="#atelier">Atelier</a>
+  </nav>
+  <a class="nav-cta" href="#menu">DISCOVER THE MENU</a>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow">A PATISSERIE EXPERIENCE</div>
+    <h1>Made for<br><em>moments.</em></h1>
+    <p>تفاصيل صغيرة، مذاق لا يُنسى. في OURE، كل قطعة حلوى هي لحظة صُنعت بعناية لتستمتع بها على مهل.</p>
+    <a class="primary-link" href="#menu">EXPLORE OUR MENU <b aria-hidden="true">←</b></a>
+  </div>
+  <div class="hero-visual"><img src="./img/panner(2).avif" alt="تورتة الشوكولاتة الداكنة بكريمة الجاناش من OURE" width="1500" height="1103" fetchpriority="high" decoding="async"></div>
+  <div class="hero-stamp" aria-hidden="true">CRAFTED<br>WITH<br>INTENTION</div>
+  <div class="hero-index"><span>01</span> / THE OURE EXPERIENCE</div>
+</section>
+
+<section class="section menu-section" id="menu">
+  <div class="menu-head reveal">
+    <div><div class="section-kicker">THE SIGNATURE SELECTION</div><h2 class="section-title">A little <em>pleasure.</em></h2></div>
+    <p class="section-intro">من أول طبقة لآخر لقمة، اختيرت مكوناتنا وتفاصيلنا لتصنع توازنًا مثاليًا بين النكهة والملمس.</p>
+  </div>
+
+  <div class="filters reveal" role="group" aria-label="تصفية القائمة">
+    <button class="filter" data-filter="all" aria-pressed="true">All</button>
+    <button class="filter" data-filter="cakes" aria-pressed="false">Cakes</button>
+    <button class="filter" data-filter="pastry" aria-pressed="false">Pastry</button>
+    <button class="filter" data-filter="desserts" aria-pressed="false">Desserts</button>
+  </div>
+
+  <div class="menu-grid" id="menuGrid">
+    <article class="dish" data-cat="cakes" data-name="The Oure Cake">
+      <div class="dish-image"><img src="./img/panner(2).avif" alt="تورتة شوكولاتة داكنة بالجاناش" loading="lazy" decoding="async" width="900" height="660"><span class="dish-tag">Signature</span></div>
+      <div class="dish-info"><div><h3 class="dish-name">The Oure Cake</h3><p class="dish-desc">Dark chocolate · velvet ganache</p></div><span class="price">185 EGP</span></div>
+    </article>
+    <article class="dish" data-cat="desserts" data-name="Berry Cloud">
+      <div class="dish-image"><img src="./img/paary.avif" alt="بانا كوتا بالفانيليا والفراولة الطازجة في برطمانات زجاجية" loading="lazy" decoding="async" width="900" height="1350" style="object-position:50% 40%"></div>
+      <div class="dish-info"><div><h3 class="dish-name">Berry Cloud</h3><p class="dish-desc">Vanilla cream · seasonal berries</p></div><span class="price">160 EGP</span></div>
+    </article>
+    <article class="dish" data-cat="pastry" data-name="Golden Choux">
+      <div class="dish-image"><img class="choux" src="./img/Golden Choux.jpg" alt="كرات شو ذهبية بالكريمة وصوص الشوكولاتة" loading="lazy" decoding="async" width="399" height="501" style="object-position:50% 100%;transform:scale(1.22);transform-origin:50% 92%"></div>
+      <div class="dish-info"><div><h3 class="dish-name">Golden Choux</h3><p class="dish-desc">Craquelin · praline cream</p></div><span class="price">135 EGP</span></div>
+    </article>
+    <article class="dish" data-cat="pastry" data-name="Petit Moments">
+      <div class="dish-image"><img src="./img/French pastry assortment.jpg" alt="تشكيلة من الباتيسري الفرنسي الصغير" loading="lazy" decoding="async" width="447" height="447"><span class="dish-tag">Gift box</span></div>
+      <div class="dish-info"><div><h3 class="dish-name">Petit Moments</h3><p class="dish-desc">A curated mini pastry selection</p></div><span class="price">210 EGP</span></div>
+    </article>
+    <article class="dish" data-cat="cakes" data-name="Velvet Slice">
+      <div class="dish-image"><img src="./img/Velvet Slice.avif" alt="كب كيك بكريمة الفانيليا والرشّات الملونة" loading="lazy" decoding="async" width="900" height="603"></div>
+      <div class="dish-info"><div><h3 class="dish-name">Velvet Slice</h3><p class="dish-desc">Vanilla sponge · silky cream</p></div><span class="price">155 EGP</span></div>
+    </article>
+    <article class="dish" data-cat="desserts" data-name="Cocoa Ritual">
+      <div class="dish-image"><img src="./img/cockies" alt="كوكيز دافئة بالشوكولاتة البلجيكية" loading="lazy" decoding="async" width="900" height="1126" style="object-position:50% 30%"></div>
+      <div class="dish-info"><div><h3 class="dish-name">Cocoa Ritual</h3><p class="dish-desc">Warm cookie · Belgian chocolate</p></div><span class="price">120 EGP</span></div>
+    </article>
+  </div>
+  <div class="menu-note">A SEASONAL MENU · MADE FRESH DAILY</div>
+</section>
+
+<section class="section story" id="story">
+  <div class="story-photo reveal"><img src="./img/section img.avif" alt="كرواسون طازج مع رشّة سكر ناعم" loading="lazy" decoding="async" width="1100" height="880"></div>
+  <div class="story-copy reveal">
+    <div class="section-kicker">BEHIND THE CRAFT</div>
+    <h2 class="section-title">Not just sweet.<br><em>Meaningful.</em></h2>
+    <p class="section-intro">بدأت حكاية OURE من شغف بالتفاصيل؛ من اختيار أجود المكونات، إلى اللحظة التي توضع فيها اللمسة الأخيرة. نؤمن أن الفخامة الحقيقية ليست في المبالغة، بل في الإتقان والبساطة والإحساس.</p>
+    <dl class="facts">
+      <div><dt>Daily</dt><dd>مخبوزات طازجة</dd></div>
+      <div><dt>Seasonal</dt><dd>قائمة متجددة</dd></div>
+    </dl>
+    <a class="primary-link" href="#atelier">THE ART OF OURE <b aria-hidden="true">←</b></a>
+  </div>
+</section>
+
+<section class="pairings" id="pairings">
+  <div class="pairings-head reveal"><div class="section-kicker">THE PERFECT MATCH</div><h2 class="section-title">Pair it with <em>pleasure.</em></h2><p class="section-intro">لأن التجربة الكاملة تبدأ من الاختيار الصحيح.</p></div>
+  <div class="pairing-grid reveal">
+    <article class="pairing">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 12h16v6a7 7 0 0 1-7 7h-2a7 7 0 0 1-7-7z"/><path d="M22 14h2.5a2.5 2.5 0 0 1 0 5H22"/><path d="M11 5c-1 1.5 1 2.500 0 4M16 5c-1 1.500 1 2.500 0 4"/></svg>
+      <h3>Espresso &amp; Dark</h3><p>إسبريسو غني يبرز عمق الشوكولاتة الداكنة.</p>
+    </article>
+    <article class="pairing">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 13h22l-2.500 11a3 3 0 0 1-3 2.300h-11a3 3 0 0 1-3-2.300z"/><path d="M9 13c0-4 3-7 7-7s7 3 7 7"/></svg>
+      <h3>Matcha &amp; Vanilla</h3><p>توازن هادئ بين نكهة الماتشا وكريمة الفانيليا.</p>
+    </article>
+    <article class="pairing">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 11h18l-2 13a3 3 0 0 1-3 2.500h-8a3 3 0 0 1-3-2.500z"/><path d="M10 16c2 2 4-2 6 0s4-2 6 0"/><path d="M12 7h8"/></svg>
+      <h3>Flat White &amp; Praline</h3><p>قوام مخملي ولمسة بندق دافئة في كل رشفة.</p>
+    </article>
+  </div>
+</section>
+
+<section class="atelier" id="atelier">
+  <div class="atelier-visual"><img src="./img/secion img(2).avif" alt="واجهة مخبز حِرفي بالخبز والمعجنات الطازجة" loading="lazy" decoding="async" width="1400" height="1042"></div>
+  <div class="atelier-copy reveal">
+    <div class="section-kicker">THE OURE ATELIER</div>
+    <h2 class="section-title">Where craft<br>becomes <em>art.</em></h2>
+    <p class="section-intro">وراء كل قطعة حكاية من الحِرفة والصبر. مساحة نختبر فيها النكهات، نعيد ابتكار الكلاسيكيات، ونصنع تفاصيل تستحق أن تُتذوّق.</p>
+    <a class="primary-link" href="#menu">DISCOVER THE COLLECTION <b aria-hidden="true">←</b></a>
+  </div>
+</section>
+
+<section class="quote">
+  <div class="quote-mark" aria-hidden="true">“</div>
+  <blockquote>Some moments deserve more than a taste. They deserve to be remembered.</blockquote>
+  <small>THE OURE PHILOSOPHY</small>
+</section>
+
+<!-- يظهر تلقائيًا فقط بعد وضع رقم واتساب في CONFIG أسفل الصفحة -->
+<section class="reserve" id="reserve">
+  <div><h2>Order your moment.</h2><p>اطلب أو احجز مباشرة عبر واتساب.</p></div>
+  <a href="#" id="reserveLink" target="_blank" rel="noopener">WhatsApp us</a>
+</section>
+</main>
+
+<footer>
+  <div class="footer-main">
+    <div class="footer-brand"><a class="logo" href="#home" aria-label="OURE">OUR<span>E</span>.</a><p>Crafted with intention. Served with feeling. A little pleasure, in every detail.</p></div>
+    <div class="footer-links">
+      <div><strong>EXPLORE</strong><a href="#menu">The Menu</a><a href="#story">Our Story</a><a href="#pairings">Pairings</a></div>
+      <div><strong>FOLLOW THE MOOD</strong><a href="#atelier">The Atelier</a><a href="#home">Back to top ↑</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom"><span>© <span id="year">2026</span> OURE PATISSERIE</span><span>MADE WITH INTENTION — ALEXANDRIA</span></div>
+</footer>
+<button class="to-top" id="toTop" aria-label="العودة للأعلى">↑</button>
+
+<script>
+/* ====== إعدادات سهلة: ضع رقم واتساب بالصيغة الدولية بدون + (مثال: 201012345678) ====== */
+const CONFIG = { whatsapp: "" };
+
+const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const header = $('header'), toggle = $('.menu-toggle'), nav = $('#nav'), toTop = $('#toTop');
+
+/* قائمة الموبايل */
+function closeNav(){ nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); toggle.textContent='☰'; }
+toggle.addEventListener('click', () => {
+  const open = nav.classList.toggle('open');
+  toggle.setAttribute('aria-expanded', String(open));
+  toggle.textContent = open ? '×' : '☰';
+});
+$$('a', nav).forEach(a => a.addEventListener('click', closeNav));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeNav(); });
+document.addEventListener('click', e => { if (!header.contains(e.target)) closeNav(); });
+
+/* الهيدر عند التمرير + زر الرجوع للأعلى */
+let ticking = false;
+function onScroll(){
+  header.classList.toggle('scrolled', scrollY > 40);
+  toTop.classList.toggle('show', scrollY > 900);
+  ticking = false;
+}
+addEventListener('scroll', () => { if (!ticking) { requestAnimationFrame(onScroll); ticking = true; } }, { passive: true });
+onScroll();
+toTop.addEventListener('click', () => scrollTo({ top: 0 }));
+
+/* تمييز القسم الحالي في القائمة */
+const links = $$('.nav a'), sections = links.map(a => $(a.getAttribute('href')));
+const spy = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id));
+}), { rootMargin: '-45% 0px -50% 0px' });
+sections.forEach(s => s && spy.observe(s));
+
+/* ظهور الأقسام */
+const io = new IntersectionObserver(es => es.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add('visible'); io.unobserve(en.target); }
+}), { threshold: .12 });
+$$('.reveal').forEach(el => io.observe(el));
+
+/* تصفية المنيو */
+const filters = $$('.filter'), dishes = $$('.dish');
+filters.forEach(btn => btn.addEventListener('click', () => {
+  const f = btn.dataset.filter;
+  filters.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+  dishes.forEach(d => {
+    const show = f === 'all' || d.dataset.cat === f;
+    d.hidden = !show;
+    if (show) { d.style.animation = 'none'; d.offsetHeight; d.style.animation = ''; }
+  });
+}));
+
+/* طلب واتساب (يعمل فقط لو الرقم موجود) */
+if (CONFIG.whatsapp) {
+  document.body.classList.add('has-order');
+  const wa = msg => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+  dishes.forEach(d => {
+    const a = document.createElement('a');
+    a.className = 'order'; a.target = '_blank'; a.rel = 'noopener';
+    a.href = wa(`مرحبًا OURE، أودّ طلب: ${d.dataset.name}`);
+    a.innerHTML = 'ORDER ON WHATSAPP <b aria-hidden="true">←</b>';
+    d.appendChild(a);
+  });
+  $('#reserveLink').href = wa('مرحبًا OURE، أودّ الاستفسار / الحجز.');
+}
+$('#year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
